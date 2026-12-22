@@ -8,6 +8,9 @@ author_profile: true
 &dagger; indicates my contribution as a co-first author, * indicates my contribution as a co-corresponding author.
 ### <span style="color: var(--my-custom-blue);">At IBS-QNS</span>
 
+***Atomic-scale charge transport across stacking faults in few-layer graphene***<br>
+Yaowu Liu, Zichun Zhang, **Hoang-Anh Le**&dagger;, Lichen Ji, Wei Chen, Xinyu Zhou, Xiaopeng Hu, Luxin Li, Christoph Wolf, Qi-kun Xue, Shuai-Hua Ji, [ACS Nano (2026)](https://doi.org/10.1021/acsnano.6c15512)
+
 ***Theory of electron spin resonance scanning tunneling microscopy: the first decade***<br>
 Saba Taherpour, Denis Janković, Jose Reina-Galvez, **Hoang-Anh Le*** and Christoph Wolf, [J. Phys.: Condens. Matter **38** 243003 (2026)](https://doi.org/10.1088/1361-648X/ae76a6) [[arXiv]](https://doi.org/10.48550/arXiv.2606.27830)
 
