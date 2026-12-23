@@ -6,10 +6,16 @@ author_profile: true
 ---
 ## Journal Articles
 &dagger; indicates my contribution as a co-first author, * indicates my contribution as a co-corresponding author.
+
+### <span style="color: var(--my-custom-blue);">Preprint</span>
+
+***Emergent &#8484;<sub>2</sub> Gauge Structure in Disordered Electron Ladders and Graphene Nanoribbons***<br>
+S.-R. Eric Yang, Hyun Cheol Lee and **Hoang-Anh Le**, [[arXiv:2612.36168]](https://doi.org/10.48550/arXiv.2612.36168)
+
 ### <span style="color: var(--my-custom-blue);">At IBS-QNS</span>
 
 ***Atomic-scale charge transport across stacking faults in few-layer graphene***<br>
-Yaowu Liu, Zichun Zhang, **Hoang-Anh Le**&dagger;, Lichen Ji, Wei Chen, Xinyu Zhou, Xiaopeng Hu, Luxin Li, Christoph Wolf, Qi-Kun Xue, Shuai-Hua Ji, [ACS Nano (2026)](https://doi.org/10.1021/acsnano.6c15512)
+Yaowu Liu, Zichun Zhang, **Hoang-Anh Le**&dagger;, Lichen Ji, Wei Chen, Xinyu Zhou, Xiaopeng Hu, Luxin Li, Christoph Wolf, Qi-Kun Xue and Shuai-Hua Ji, [ACS Nano (2026)](https://doi.org/10.1021/acsnano.6c15512)
 
 ***Theory of electron spin resonance scanning tunneling microscopy: the first decade***<br>
 Saba Taherpour, Denis Janković, Jose Reina-Galvez, **Hoang-Anh Le*** and Christoph Wolf, [J. Phys.: Condens. Matter **38** 243003 (2026)](https://doi.org/10.1088/1361-648X/ae76a6) [[arXiv]](https://doi.org/10.48550/arXiv.2606.27830)
